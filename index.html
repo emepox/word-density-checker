@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Density checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Density checker for beautiful people like you</h1>
+
+  <div class="container">
+    <section class="input-area">
+      <h2>Introduce your piece of art, you handsome, you</h2>
+      <textarea id="text-input" placeholder="Write or paste something, darling..."></textarea>
+      <div class="controls">
+        <div class="filter-common">
+          <label for="filter-common-textarea">Common irrelevant words:</label>
+          <textarea id="filter-common-textarea" placeholder="Too much to handle..."></textarea>
+        </div>
+        <div class="filter-out">
+          <label for="filter-out-textarea">Filter out these bad girls too:</label>
+          <textarea id="filter-out-textarea" placeholder="Out of my sight..."></textarea>
+        </div>
+        <div class="filter-amount">
+          <label for="min-count">Minimum of repetitions:</label>
+          <input type="number" id="min-count" value="1" min="1">
+        </div>
+      </div>
+      <div class="analyze-button">
+        <button id="analyze-btn">Analise</button>
+      </div>
+    </section>
+
+    <section class="output-area">
+      <h2>Results</h2>
+      <div class="tabs">
+        <button class="tab active" data-ngram="1">1 word</button>
+        <button class="tab" data-ngram="2">2 words</button>
+        <button class="tab" data-ngram="3">3 words</button>
+      </div>
+      <div id="results"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
